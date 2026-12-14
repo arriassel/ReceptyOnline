@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReceptyApp</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>ReceptyApp</h1>
+    <nav>
+      <button data-tab="plan" class="active">Plán</button>
+      <button data-tab="library">Knihovna</button>
+      <button data-tab="decisions">Rozhodnutí</button>
+      <button data-tab="settings">Nastavení</button>
+    </nav>
+    <div id="stats" class="muted"></div>
+  </header>
+  <main>
+    <section id="tab-plan"></section>
+    <section id="tab-library" hidden></section>
+    <section id="tab-decisions" hidden></section>
+    <section id="tab-settings" hidden></section>
+  </main>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

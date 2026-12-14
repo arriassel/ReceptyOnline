@@ -1,0 +1,876 @@
+[
+ {
+  "title": "Špagety aglio e olio",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "400 g špaget",
+   "6 stroužků česneku",
+   "1 chilli paprička",
+   "100 ml olivového oleje",
+   "svazek petržele",
+   "50 g parmazánu",
+   "sůl"
+  ],
+  "steps": [
+   "Špagety uvařit v osolené vodě al dente, odebrat hrnek vody z vaření.",
+   "Na oleji zvolna osmahnout na plátky nakrájený česnek a chilli, až česnek lehce zezlátne.",
+   "Přidat scezené špagety a trochu vody z vaření, promíchat, posypat petrželkou a parmazánem."
+  ]
+ },
+ {
+  "title": "Těstoviny s rajčatovou omáčkou a mozzarellou",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "400 g těstovin",
+   "1 cibule",
+   "2 stroužky česneku",
+   "2 plechovky krájených rajčat",
+   "1 mozzarella",
+   "lžíce olivového oleje",
+   "sušené oregano",
+   "čerstvá bazalka",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na oleji osmahnout cibuli a česnek, přidat rajčata a oregano, osolit a 15 minut probublávat.",
+   "Mezitím uvařit těstoviny.",
+   "Těstoviny smíchat s omáčkou, přidat natrhanou mozzarellu a bazalku."
+  ]
+ },
+ {
+  "title": "Těstoviny s pestem a cherry rajčaty",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 15,
+  "ingredients": [
+   "400 g těstovin",
+   "1 sklenice bazalkového pesta",
+   "250 g cherry rajčat",
+   "50 g parmazánu",
+   "hrst piniových oříšků",
+   "sůl"
+  ],
+  "steps": [
+   "Uvařit těstoviny v osolené vodě.",
+   "Oříšky opražit nasucho na pánvi, rajčata rozpůlit.",
+   "Scezené těstoviny smíchat s pestem, rajčaty a lžící vody z vaření, posypat parmazánem a oříšky."
+  ]
+ },
+ {
+  "title": "Carbonara",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "400 g špaget",
+   "150 g slaniny (pancetty)",
+   "4 vejce",
+   "80 g parmazánu",
+   "pepř, sůl"
+  ],
+  "steps": [
+   "Uvařit špagety v osolené vodě.",
+   "Slaninu nakrájet na nudličky a opéct dokřupava.",
+   "Vejce rozšlehat s nastrouhaným parmazánem a pepřem.",
+   "Pánev stáhnout z ohně, přidat špagety, vaječnou směs a trochu vody z vaření, rychle promíchat do krémova."
+  ]
+ },
+ {
+  "title": "Šunkofleky",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 45,
+  "ingredients": [
+   "400 g fleků (těstovin)",
+   "300 g šunky",
+   "1 cibule",
+   "3 vejce",
+   "200 ml mléka",
+   "100 g strouhaného sýra",
+   "lžíce másla",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Těstoviny uvařit a scedit.",
+   "Na másle osmahnout cibuli, přidat nakrájenou šunku.",
+   "Vejce rozšlehat s mlékem, osolit, opepřit.",
+   "Vše smíchat v zapékací misce, zalít vaječnou směsí, posypat sýrem a péct 25 minut na 190 °C."
+  ]
+ },
+ {
+  "title": "Smažená rýže s vejcem a zeleninou",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 20,
+  "ingredients": [
+   "500 g uvařené rýže (ideálně ze včerejška)",
+   "3 vejce",
+   "200 g mraženého hrášku s mrkví",
+   "3 jarní cibulky",
+   "2 stroužky česneku",
+   "3 lžíce sójové omáčky",
+   "2 lžíce oleje"
+  ],
+  "steps": [
+   "Ve woku rozpálit olej, vejce rozmíchat a usmažit, odložit stranou.",
+   "Osmahnout česnek a zeleninu, přidat rýži a smažit za stálého míchání 5 minut.",
+   "Vrátit vejce, dochutit sójovou omáčkou a posypat jarní cibulkou."
+  ]
+ },
+ {
+  "title": "Šakšuka",
+  "category": "Hlavní jídla",
+  "portions": "2-3 porce",
+  "minutes": 25,
+  "ingredients": [
+   "1 cibule",
+   "1 červená paprika",
+   "2 stroužky česneku",
+   "1 plechovka krájených rajčat",
+   "4 vejce",
+   "1 lžička mleté papriky",
+   "1 lžička mletého kmínu",
+   "lžíce olivového oleje",
+   "petržel nebo koriandr",
+   "pečivo k podávání",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na oleji osmahnout cibuli a papriku, přidat česnek a koření.",
+   "Přilít rajčata, osolit a 10 minut povařit.",
+   "Udělat důlky, rozklepnout do nich vejce, přikrýt a vařit asi 6 minut, než bílek ztuhne.",
+   "Posypat bylinkami a podávat s pečivem."
+  ]
+ },
+ {
+  "title": "Omeleta se sýrem a zeleninou",
+  "category": "Hlavní jídla",
+  "portions": "2 porce",
+  "minutes": 15,
+  "ingredients": [
+   "5 vajec",
+   "50 ml mléka",
+   "80 g strouhaného sýra",
+   "1 paprika",
+   "hrst baby špenátu",
+   "lžíce másla",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Vejce rozšlehat s mlékem, solí a pepřem.",
+   "Na másle krátce osmahnout papriku a špenát.",
+   "Zalít vejci, na mírném ohni nechat ztuhnout, posypat sýrem a přeložit napůl."
+  ]
+ },
+ {
+  "title": "Pečená kuřecí stehna s bramborami na plechu",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 60,
+  "ingredients": [
+   "4 kuřecí stehna",
+   "1 kg brambor",
+   "2 cibule",
+   "1 hlavička česneku",
+   "3 lžíce oleje",
+   "1 lžička sladké mleté papriky",
+   "sušený rozmarýn",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Stehna potřít olejem, paprikou, solí a pepřem.",
+   "Brambory nakrájet na měsíčky, cibuli na čtvrtky, promíchat s olejem, solí a rozmarýnem.",
+   "Vše rozložit na plech, přidat stroužky česneku a péct 50 minut na 200 °C."
+  ]
+ },
+ {
+  "title": "Kuřecí nudličky s paprikou po čínsku",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "500 g kuřecích prsou",
+   "2 papriky",
+   "1 cibule",
+   "2 stroužky česneku",
+   "kousek zázvoru",
+   "3 lžíce sójové omáčky",
+   "1 lžíce kukuřičného škrobu",
+   "2 lžíce oleje",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Maso nakrájet na nudličky a obalit ve škrobu a lžíci sójové omáčky.",
+   "Ve woku zprudka osmažit maso, odložit.",
+   "Osmažit cibuli, papriku, česnek a zázvor, vrátit maso, přilít zbytek sójové omáčky a trochu vody.",
+   "Podávat s rýží."
+  ]
+ },
+ {
+  "title": "Chilli con carne",
+  "category": "Hlavní jídla",
+  "portions": "5 porcí",
+  "minutes": 50,
+  "ingredients": [
+   "500 g mletého hovězího masa",
+   "1 cibule",
+   "2 stroužky česneku",
+   "1 červená paprika",
+   "1 plechovka krájených rajčat",
+   "1 plechovka červených fazolí",
+   "1 plechovka kukuřice",
+   "1 lžička mletého kmínu",
+   "1 lžička chilli",
+   "lžíce oleje",
+   "rýže nebo pečivo k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Na oleji osmahnout cibuli, česnek a papriku.",
+   "Přidat maso a opékat, dokud nezhnědne, přidat koření.",
+   "Přidat rajčata, fazole a kukuřici a dusit 30 minut.",
+   "Podávat s rýží nebo pečivem."
+  ]
+ },
+ {
+  "title": "Mexická bowl s mletým masem a rýží",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "400 g mletého masa",
+   "250 g rýže",
+   "1 plechovka černých fazolí",
+   "1 plechovka kukuřice",
+   "2 rajčata",
+   "1 avokádo",
+   "1 limetka",
+   "zakysaná smetana",
+   "1 lžička mletého kmínu",
+   "1 lžička uzené papriky",
+   "sůl"
+  ],
+  "steps": [
+   "Uvařit rýži.",
+   "Maso opéct s kmínem, paprikou a solí, přidat fazole a prohřát.",
+   "Do misek dát rýži, maso, kukuřici, nakrájená rajčata a avokádo, pokapat limetkou a přidat lžíci zakysané smetany."
+  ]
+ },
+ {
+  "title": "Tortilla wrapy s kuřetem a zeleninou",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "8 tortill",
+   "500 g kuřecích prsou",
+   "1 ledový salát",
+   "2 rajčata",
+   "1 okurka",
+   "150 g zakysané smetany",
+   "1 stroužek česneku",
+   "1 lžička mleté papriky",
+   "lžíce oleje",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Kuře nakrájet na nudličky, okořenit paprikou, solí a pepřem a opéct na oleji.",
+   "Zakysanou smetanu smíchat s prolisovaným česnekem a solí.",
+   "Tortilly nahřát, potřít dresinkem, naplnit masem a zeleninou a zabalit."
+  ]
+ },
+ {
+  "title": "Quesadilla s fazolemi a sýrem",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "8 tortill",
+   "1 plechovka červených fazolí",
+   "1 plechovka kukuřice",
+   "200 g strouhaného sýra (čedar)",
+   "1 červená paprika",
+   "1 lžička mletého kmínu",
+   "salsa nebo zakysaná smetana k podávání"
+  ],
+  "steps": [
+   "Fazole slít a lehce rozmačkat s kmínem.",
+   "Na polovinu tortill rozetřít fazole, přidat kukuřici, papriku a sýr, přiklopit druhou tortillou.",
+   "Opéct nasucho na pánvi z obou stran dozlatova, nakrájet na trojúhelníky."
+  ]
+ },
+ {
+  "title": "Čočka na kyselo s vejcem",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 40,
+  "ingredients": [
+   "300 g hnědé čočky",
+   "1 cibule",
+   "2 lžíce hladké mouky",
+   "2 lžíce másla",
+   "2 lžíce octa",
+   "1 lžička cukru",
+   "4 vejce",
+   "4 kyselé okurky",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Čočku propláchnout a uvařit do měkka (cca 25 minut).",
+   "Na másle osmahnout cibuli, přidat mouku a udělat světlou jíšku, zalít trochou vody z čočky a rozmíchat.",
+   "Přidat k čočce, povařit 5 minut, dochutit octem, cukrem, solí a pepřem.",
+   "Podávat s volským okem a okurkou."
+  ]
+ },
+ {
+  "title": "Kuskus se zeleninou a fetou",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 20,
+  "ingredients": [
+   "250 g kuskusu",
+   "1 cuketa",
+   "1 červená paprika",
+   "1 červená cibule",
+   "150 g balkánského sýra / fety",
+   "1 citron",
+   "3 lžíce olivového oleje",
+   "svazek petržele",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Kuskus zalít stejným objemem vroucí osolené vody, přikrýt a nechat 5 minut nabobtnat.",
+   "Zeleninu nakrájet na kostičky a opéct na oleji.",
+   "Kuskus prohrabat vidličkou, smíchat se zeleninou, citronovou šťávou a petrželkou, posypat nadrobenou fetou."
+  ]
+ },
+ {
+  "title": "Pečené klobásy se zeleninou na plechu",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 45,
+  "ingredients": [
+   "4 klobásy",
+   "800 g brambor",
+   "2 papriky",
+   "1 cuketa",
+   "2 červené cibule",
+   "3 lžíce oleje",
+   "sušený tymián",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Brambory a zeleninu nakrájet na kousky, promíchat s olejem, tymiánem, solí a pepřem.",
+   "Rozložit na plech, navrch dát klobásy.",
+   "Péct 35–40 minut na 200 °C, v polovině promíchat."
+  ]
+ },
+ {
+  "title": "Treska na másle s bramborem",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "600 g filetů z tresky",
+   "1 kg brambor",
+   "50 g másla",
+   "1 citron",
+   "2 lžíce hladké mouky",
+   "svazek petržele",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Brambory oloupat a uvařit v osolené vodě.",
+   "Ryby osolit, opepřit, obalit v mouce a opéct na másle z obou stran (cca 3 minuty z každé strany).",
+   "Brambory přelít rozpuštěným máslem s petrželkou, rybu pokapat citronem."
+  ]
+ },
+ {
+  "title": "Domácí burgery",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "600 g mletého hovězího masa",
+   "4 bulky na burgery",
+   "4 plátky čedaru",
+   "1 rajče",
+   "1 červená cibule",
+   "listový salát",
+   "kyselé okurky",
+   "kečup, hořčice",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Z masa vytvarovat 4 placky, osolit a opepřit.",
+   "Opéct na rozpálené pánvi 3–4 minuty z každé strany, na konci přidat sýr a nechat rozpustit.",
+   "Bulky rozpůlit, opéct a složit burgery se zeleninou a omáčkami."
+  ]
+ },
+ {
+  "title": "Francouzské brambory",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 70,
+  "ingredients": [
+   "1 kg brambor",
+   "200 g uzeného masa nebo šunky",
+   "1 cibule",
+   "4 vejce",
+   "200 ml mléka",
+   "100 g strouhaného sýra",
+   "lžíce másla",
+   "kyselé okurky k podávání",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Brambory uvařit ve slupce, oloupat a nakrájet na plátky.",
+   "Cibuli osmahnout s nakrájeným masem.",
+   "Do vymazané zapékací misky vrstvit brambory a maso, zalít vejci rozšlehanými s mlékem, posypat sýrem.",
+   "Péct 30 minut na 190 °C."
+  ]
+ },
+ {
+  "title": "Těstoviny se smetanovou špenátovou omáčkou",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "400 g těstovin",
+   "300 g baby špenátu",
+   "2 stroužky česneku",
+   "200 ml smetany na vaření",
+   "60 g parmazánu",
+   "lžíce másla",
+   "muškátový oříšek",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Uvařit těstoviny.",
+   "Na másle osmahnout česnek, přidat špenát a nechat spadnout.",
+   "Přilít smetanu, přidat parmazán, ochutit solí, pepřem a muškátovým oříškem, promíchat s těstovinami."
+  ]
+ },
+ {
+  "title": "Kuřecí řízek na přírodno s bramborovou kaší",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 35,
+  "ingredients": [
+   "4 kuřecí prsa",
+   "1 kg brambor",
+   "200 ml mléka",
+   "60 g másla",
+   "2 lžíce hladké mouky",
+   "lžíce oleje",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Brambory oloupat, uvařit v osolené vodě, scedit a rozmačkat s teplým mlékem a máslem.",
+   "Maso naklepat, osolit, opepřit a z jedné strany poprášit moukou.",
+   "Opéct na oleji a kousku másla z obou stran, podlít trochou vody a krátce podusit.",
+   "Podávat s kaší a výpekem."
+  ]
+ },
+ {
+  "title": "Česnečka",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "5 brambor",
+   "1 hlavička česneku",
+   "1 cibule",
+   "lžíce sádla nebo másla",
+   "1 lžička kmínu",
+   "majoránka",
+   "100 g strouhaného sýra",
+   "krutony nebo opečený chléb",
+   "sůl"
+  ],
+  "steps": [
+   "Na tuku osmahnout cibuli, přidat kmín a brambory na kostičky.",
+   "Zalít litrem vody, osolit a vařit do měkka.",
+   "Stáhnout z ohně, přidat prolisovaný česnek a majoránku.",
+   "Podávat se sýrem a krutony."
+  ]
+ },
+ {
+  "title": "Čočková polévka",
+  "category": "Polévky",
+  "portions": "5 porcí",
+  "minutes": 40,
+  "ingredients": [
+   "250 g hnědé čočky",
+   "2 brambory",
+   "1 mrkev",
+   "1 cibule",
+   "2 stroužky česneku",
+   "2 lžíce oleje",
+   "1 lžíce hladké mouky",
+   "majoránka",
+   "1 lžíce octa",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Čočku propláchnout a vařit v 1,5 l vody s nakrájenou mrkví a bramborami do měkka.",
+   "Na oleji osmahnout cibuli, zaprášit moukou, krátce opéct a vmíchat do polévky.",
+   "Přidat česnek a majoránku, dochutit octem, solí a pepřem."
+  ]
+ },
+ {
+  "title": "Hrášková krémová polévka",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "500 g mraženého hrášku",
+   "1 cibule",
+   "1 brambora",
+   "800 ml zeleninového vývaru",
+   "100 ml smetany",
+   "lžíce másla",
+   "čerstvá máta",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na másle osmahnout cibuli, přidat nakrájenou bramboru a zalít vývarem.",
+   "Vařit 10 minut, přidat hrášek a vařit dalších 5 minut.",
+   "Přidat mátu a smetanu, rozmixovat dohladka a dochutit."
+  ]
+ },
+ {
+  "title": "Kuřecí polévka s nudlemi",
+  "category": "Polévky",
+  "portions": "6 porcí",
+  "minutes": 60,
+  "ingredients": [
+   "2 kuřecí stehna",
+   "2 mrkve",
+   "1 petržel",
+   "kousek celeru",
+   "1 cibule",
+   "100 g polévkových nudlí",
+   "svazek petržele",
+   "nové koření, bobkový list",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Kuře zalít 2 l studené vody, přidat cibuli, koření a sůl a vařit 40 minut.",
+   "Maso vyjmout, obrat od kostí, vývar přecedit.",
+   "Do vývaru dát nakrájenou kořenovou zeleninu a vařit 10 minut, přidat nudle a maso a dovařit.",
+   "Posypat petrželkou."
+  ]
+ },
+ {
+  "title": "Zeleninová polévka",
+  "category": "Polévky",
+  "portions": "6 porcí",
+  "minutes": 35,
+  "ingredients": [
+   "2 mrkve",
+   "1 petržel",
+   "kousek celeru",
+   "2 brambory",
+   "1 pórek",
+   "100 g mraženého hrášku",
+   "1 cuketa",
+   "lžíce másla",
+   "svazek petržele",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na másle osmahnout pórek a kořenovou zeleninu nakrájenou na kostičky.",
+   "Zalít 1,5 l vody, přidat brambory, osolit a vařit 15 minut.",
+   "Přidat cuketu a hrášek a vařit dalších 5 minut, posypat petrželkou."
+  ]
+ },
+ {
+  "title": "Rajská polévka s rýží",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "1 cibule",
+   "2 stroužky česneku",
+   "2 plechovky krájených rajčat",
+   "700 ml vývaru",
+   "60 g rýže",
+   "lžíce olivového oleje",
+   "1 lžička cukru",
+   "sušená bazalka",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na oleji osmahnout cibuli a česnek, přidat rajčata a vývar a vařit 10 minut.",
+   "Rozmixovat, přidat rýži a vařit doměkka (asi 15 minut).",
+   "Dochutit cukrem, bazalkou, solí a pepřem."
+  ]
+ },
+ {
+  "title": "Řecký salát",
+  "category": "Saláty",
+  "portions": "3 porce",
+  "minutes": 15,
+  "ingredients": [
+   "4 rajčata",
+   "1 okurka",
+   "1 zelená paprika",
+   "1 červená cibule",
+   "200 g fety",
+   "hrst oliv",
+   "3 lžíce olivového oleje",
+   "sušené oregano",
+   "pečivo k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Zeleninu nakrájet na větší kousky, cibuli na tenká kolečka.",
+   "Promíchat s olivami, olejem, solí a oreganem.",
+   "Navrch položit fetu a podávat s pečivem."
+  ]
+ },
+ {
+  "title": "Caprese",
+  "category": "Saláty",
+  "portions": "2 porce",
+  "minutes": 10,
+  "ingredients": [
+   "4 rajčata",
+   "2 mozzarelly",
+   "čerstvá bazalka",
+   "3 lžíce olivového oleje",
+   "1 lžíce balzamikového octa",
+   "pečivo k podávání",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Rajčata a mozzarellu nakrájet na plátky a střídavě rozložit na talíř.",
+   "Proložit lístky bazalky, osolit, opepřit, pokapat olejem a balzamikem."
+  ]
+ },
+ {
+  "title": "Těstovinový salát s tuňákem",
+  "category": "Saláty",
+  "portions": "4 porce",
+  "minutes": 20,
+  "ingredients": [
+   "300 g těstovin",
+   "2 plechovky tuňáka",
+   "1 plechovka kukuřice",
+   "1 okurka",
+   "250 g cherry rajčat",
+   "1 červená cibule",
+   "3 lžíce olivového oleje",
+   "1 citron",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Těstoviny uvařit, scedit a propláchnout studenou vodou.",
+   "Smíchat s tuňákem, kukuřicí a nakrájenou zeleninou.",
+   "Zakápnout olejem a citronovou šťávou, osolit a opepřit."
+  ]
+ },
+ {
+  "title": "Kuřecí salát s krutony",
+  "category": "Saláty",
+  "portions": "3 porce",
+  "minutes": 25,
+  "ingredients": [
+   "2 kuřecí prsa",
+   "1 římský salát",
+   "2 plátky toastového chleba",
+   "50 g parmazánu",
+   "150 g bílého jogurtu",
+   "1 lžíce majonézy",
+   "1 stroužek česneku",
+   "1 citron",
+   "2 lžíce oleje",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Kuřecí prsa osolit, opepřit a opéct na oleji, nakrájet na plátky.",
+   "Chléb nakrájet na kostičky a opéct dokřupava.",
+   "Jogurt smíchat s majonézou, česnekem, citronem a polovinou parmazánu.",
+   "Salát natrhat, přidat maso a krutony, přelít dresinkem a posypat zbytkem parmazánu."
+  ]
+ },
+ {
+  "title": "Žampionový krém",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "300 g žampionů",
+   "1 větší brambora",
+   "1 l vývaru (zeleninového nebo kuřecího)",
+   "250 ml smetany ke šlehání",
+   "2 lžíce másla",
+   "petržel",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na másle opéct nakrájené žampiony (pár kousků odložit na ozdobu).",
+   "Přidat bramboru na kostičky, zalít vývarem, osolit a vařit 15 minut.",
+   "Rozmixovat, přilít smetanu a krátce prošlehat, dochutit solí a pepřem.",
+   "Podávat s petrželkou, opečenými houbami nebo slaninou."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Desetiminutové kuře na citronu",
+  "category": "Hlavní jídla",
+  "portions": "2 porce",
+  "minutes": 15,
+  "ingredients": [
+   "2 kuřecí prsa",
+   "1/2 citronu",
+   "1 lžíce olivového oleje",
+   "1 mladá cuketa",
+   "1 jarní cibulka",
+   "120 ml smetany ke šlehání",
+   "bramborové noky nebo těstoviny pro 2",
+   "sůl"
+  ],
+  "steps": [
+   "Dát vařit noky nebo těstoviny.",
+   "Maso nakrájet na tenké nudličky, smíchat se solí, citronovou šťávou a nasekanou kůrou.",
+   "Maso zprudka opékat 3–4 minuty, přidat cuketu na kolečka a bílou část cibulky, minutu opékat.",
+   "Podlít smetanou, minutu povařit, přidat noky, promíchat a posypat zelenou natí."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Rychlé krůtí kari",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "500 g krůtích prsou",
+   "3 mrkve",
+   "1 cibule",
+   "2 lžičky kari koření",
+   "200 ml vývaru",
+   "kokosové mléko (podle chuti)",
+   "3 lžíce oleje",
+   "rýže k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Na oleji zvolna osmahnout mrkev na špalíčky a cibuli.",
+   "Přidat kari, minutu míchat, zalít vývarem (případně kokosovým mlékem) a povařit.",
+   "Přidat maso na nudličky a zakryté pomalu vařit 6–8 minut.",
+   "Maso vyndat, omáčku svařit na polovinu, dosolit, vrátit maso a podávat s rýží."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Zapečený lilek s parmazánem",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 90,
+  "ingredients": [
+   "4 pevné lilky",
+   "400 ml rajčatového pyré (passata)",
+   "1 mozzarella",
+   "60 g parmazánu",
+   "2 vejce",
+   "čerstvá bazalka",
+   "lžíce másla",
+   "olej na opečení",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Lilky nakrájet podélně na půlcentimetrové plátky, osolit a hodinu nechat v cedníku vypotit. Propláchnout, osušit a opéct na oleji.",
+   "Passatu ohřát se solí, pepřem a bazalkou; troubu rozpálit na 180 °C.",
+   "Do pekáčku vrstvit omáčku, lilek, parmazán, plátky mozzarelly a trochu rozšlehaných vajec.",
+   "Navrch dát kousky másla a péct 35–40 minut. Chutná teplý i studený."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Smažené marinované kuře",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 40,
+  "ingredients": [
+   "600 g kuřecích prsou",
+   "150 ml oleje do marinády",
+   "1 citron",
+   "1 stroužek česneku",
+   "hrst petržele",
+   "1 malá cibule",
+   "1 bobkový list",
+   "2 vejce",
+   "hladká mouka na obalení",
+   "olej na smažení",
+   "brambory k podávání",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Maso nakrájet na stejně silné plátky, osolit a opepřit.",
+   "Naložit do marinády z oleje, citronové šťávy, česneku, petržele, cibule a bobkového listu – aspoň na 2 hodiny, nejlépe přes noc.",
+   "Maso okapat, obalit v mouce a vejci a zvolna smažit 8–10 minut dozlatova.",
+   "Podávat se šťouchanými bramborami."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Jemný telecí guláš",
+  "category": "Hlavní jídla",
+  "portions": "5 porcí",
+  "minutes": 120,
+  "ingredients": [
+   "700 g telecí plece",
+   "450 g cibule",
+   "500 ml vývaru",
+   "2 lžičky sladké mleté papriky",
+   "5 lžic oleje",
+   "zakysaná smetana k podávání",
+   "noky nebo knedlíčky k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Na 3 lžících oleje pomalu dozlatova orestovat nadrobno nakrájenou cibuli.",
+   "Maso nakrájet na kostky, osolit a v jiném hrnci opéct na zbytku oleje.",
+   "Přidat papriku a cibuli, zalít vývarem a zakryté dusit doměkka 1–1,5 hodiny.",
+   "Maso vyndat, zbytek rozmixovat dohladka, maso vrátit a dosolit. Podávat se zakysanou smetanou a noky."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ },
+ {
+  "title": "Kuřecí paličky tandoori",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 60,
+  "ingredients": [
+   "1 kg kuřecích paliček",
+   "200 g bílého jogurtu",
+   "2 stroužky česneku",
+   "kousek zázvoru",
+   "1 lžíce mletého kmínu",
+   "1 lžička mletého koriandru",
+   "špetka kajenského pepře",
+   "1 lžička soli",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Česnek, zázvor, koření, sůl a jogurt rozmixovat na marinádu a paličky v ní nechat 1–2 dny v lednici.",
+   "Troubu rozpálit na 200 °C, paličky okapat a dát do vymazaného pekáčku.",
+   "Péct 15 minut, otočit, stáhnout na 160 °C a péct dalších asi 30 minut doměkka.",
+   "Podávat s rýží nebo s chlebem a zeleninou."
+  ],
+  "subcategory": "Kuchařka pro dceru",
+  "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
+ }
+]

@@ -1,0 +1,510 @@
+[
+ {
+  "title": "Rajčata s vejci po čínsku (番茄炒蛋)",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 15,
+  "ingredients": [
+   "5 vajec",
+   "4 zralá rajčata",
+   "2 jarní cibulky",
+   "1 lžička cukru",
+   "1 lžíce sójové omáčky",
+   "2 lžíce oleje",
+   "rýže k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Vejce rozšlehat se špetkou soli, rajčata nakrájet na měsíčky.",
+   "Na oleji usmažit vejce do měkkých hrudek a vyndat.",
+   "Osmažit rajčata, až pustí šťávu, přidat cukr a sójovou omáčku.",
+   "Vrátit vejce, krátce promíchat, posypat jarní cibulkou a podávat s rýží."
+  ],
+  "notes": "Proč: čínská domácí klasika – sedí k Hunanskému hovězímu, 地三鲜 a bok choy, a je hotová za 15 minut."
+ },
+ {
+  "title": "Mapo tofu (麻婆豆腐)",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 25,
+  "ingredients": [
+   "400 g tofu (měkčího)",
+   "150 g mletého vepřového masa",
+   "2 lžíce doubanjiang (pálivá fazolová pasta)",
+   "2 stroužky česneku",
+   "kousek zázvoru",
+   "1 lžička mletého sečuánského pepře",
+   "200 ml vývaru",
+   "1 lžíce kukuřičného škrobu",
+   "2 jarní cibulky",
+   "2 lžíce oleje",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Tofu nakrájet na kostky a 2 minuty spařit v osolené vodě.",
+   "Na oleji opéct mleté maso dokřupava, přidat doubanjiang, česnek a zázvor a smažit do rozvonění.",
+   "Přilít vývar, přidat tofu a 5 minut jemně povařit.",
+   "Zahustit škrobem rozmíchaným ve vodě, posypat sečuánským pepřem a jarní cibulkou."
+  ],
+  "notes": "Proč: máte rádi pálivé sečuánsko-hunanské chutě a tofu; ingredience seženete v asijském obchodě."
+ },
+ {
+  "title": "Kung pao kuře (宫保鸡丁)",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "500 g kuřecích stehenních řízků",
+   "80 g pražených arašídů",
+   "8 sušených chilli papriček",
+   "1 lžička sečuánského pepře",
+   "3 jarní cibulky",
+   "3 stroužky česneku",
+   "kousek zázvoru",
+   "3 lžíce sójové omáčky",
+   "2 lžíce rýžového octa",
+   "1 lžíce cukru",
+   "1 lžíce kukuřičného škrobu",
+   "2 lžíce oleje",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Maso nakrájet na kostičky a promíchat s lžící sójové omáčky a škrobem.",
+   "Smíchat omáčku: zbytek sóji, ocet, cukr a 3 lžíce vody.",
+   "Na oleji krátce osmažit chilli a sečuánský pepř, přidat maso a zprudka opéct.",
+   "Přidat česnek, zázvor a cibulku, zalít omáčkou, nechat zhoustnout a vmíchat arašídy."
+  ],
+  "notes": "Proč: stir-fry jako vaše vepřové s celerem nebo hlíva s brokolicí, jen s kuřetem a arašídy."
+ },
+ {
+  "title": "Sečuánský lilek (鱼香茄子)",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 30,
+  "ingredients": [
+   "2 lilky",
+   "100 g mletého vepřového masa (lze vynechat)",
+   "1 lžíce doubanjiang",
+   "3 stroužky česneku",
+   "kousek zázvoru",
+   "2 lžíce sójové omáčky",
+   "1 lžíce rýžového octa",
+   "1 lžíce cukru",
+   "1 lžička kukuřičného škrobu",
+   "3 lžíce oleje",
+   "jarní cibulka",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Lilky nakrájet na hranolky, osolit a 10 minut nechat stát, pak osušit.",
+   "Na oleji lilek opéct do měkka a vyndat.",
+   "Opéct maso, přidat doubanjiang, česnek a zázvor.",
+   "Vrátit lilek, přilít sóju, ocet, cukr a škrob rozmíchaný ve 100 ml vody, nechat zhoustnout a posypat cibulkou."
+  ],
+  "notes": "Proč: lilek máte rádi (地三鲜, pečený lilek s česnekem) – tohle je jeho nejznámější čínská úprava."
+ },
+ {
+  "title": "Pad kra pao – thajské kuře s bazalkou",
+  "category": "Hlavní jídla",
+  "portions": "3 porce",
+  "minutes": 20,
+  "ingredients": [
+   "500 g mletého nebo nadrobno nakrájeného kuřecího masa",
+   "4 stroužky česneku",
+   "2–3 thajské chilli papričky",
+   "velká hrst thajské bazalky",
+   "2 lžíce ústřicové omáčky",
+   "1 lžíce sójové omáčky",
+   "1 lžíce rybí omáčky",
+   "1 lžička cukru",
+   "3 vejce",
+   "olej",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Česnek s chilli utlouct nebo nasekat nadrobno.",
+   "Na oleji krátce osmažit, přidat maso a opékat, dokud nezbělá.",
+   "Přidat omáčky a cukr, na konci vmíchat bazalku.",
+   "Zvlášť usmažit volská oka s křupavým okrajem a podávat na rýži s masem."
+  ],
+  "notes": "Proč: rychlé thajské jídlo do týdne – k vašim thajským curry, ale bez dlouhého vaření."
+ },
+ {
+  "title": "Massaman curry s kuřetem a bramborami",
+  "category": "Hlavní jídla",
+  "portions": "5 porcí",
+  "minutes": 50,
+  "ingredients": [
+   "600 g kuřecích stehenních řízků",
+   "3 lžíce massaman kari pasty",
+   "400 ml kokosového mléka",
+   "600 g brambor",
+   "1 cibule",
+   "50 g pražených arašídů",
+   "1 lžíce rybí omáčky",
+   "1 lžíce třtinového cukru",
+   "1 lžíce tamarindové pasty nebo limetka",
+   "lžíce oleje",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Na oleji osmažit kari pastu, přidat polovinu kokosového mléka a nechat probublat.",
+   "Přidat maso, cibuli a brambory na kostky, zalít zbytkem mléka a trochou vody.",
+   "Dusit 25–30 minut, dokud brambory nezměknou.",
+   "Dochutit rybí omáčkou, cukrem a tamarindem, posypat arašídy."
+  ],
+  "notes": "Proč: jemnější, sladší thajské curry s bramborami – varianta k vašemu zelenému a červenému curry."
+ },
+ {
+  "title": "Palak paneer",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 35,
+  "ingredients": [
+   "500 g špenátu (i mraženého)",
+   "250 g paneeru (nebo halloumi / tofu)",
+   "1 cibule",
+   "2 rajčata",
+   "3 stroužky česneku",
+   "kousek zázvoru",
+   "1 zelená chilli paprička",
+   "1 lžička garam masaly",
+   "1 lžička mletého kmínu",
+   "100 ml smetany",
+   "2 lžíce ghí nebo oleje",
+   "rýže nebo naan k podávání",
+   "sůl"
+  ],
+  "steps": [
+   "Špenát krátce spařit a rozmixovat.",
+   "Paneer nakrájet na kostky a opéct dozlatova.",
+   "Na ghí osmažit cibuli, česnek, zázvor a chilli, přidat koření a nakrájená rajčata a 5 minut podusit.",
+   "Přidat špenát a smetanu, povařit, osolit a vmíchat paneer. Podávat s rýží nebo vaším naanem."
+  ],
+  "notes": "Proč: indická kuchyně u vás vede (butter chicken, khumb masala, dhál) a naan i ghí už máte v receptech."
+ },
+ {
+  "title": "Japonské kari s kuřetem a zeleninou",
+  "category": "Hlavní jídla",
+  "portions": "5 porcí",
+  "minutes": 40,
+  "ingredients": [
+   "500 g kuřecích stehenních řízků",
+   "2 cibule",
+   "2 mrkve",
+   "3 brambory",
+   "1 balení japonského kari (roux, cca 100 g)",
+   "lžíce oleje",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Na oleji osmahnout maso nakrájené na kousky a cibuli.",
+   "Přidat mrkev a brambory na kostky, zalít 800 ml vody a vařit 15–20 minut.",
+   "Stáhnout z ohně, vmíchat nalámaný kari roux a za míchání povařit, až omáčka zhoustne.",
+   "Podávat s rýží."
+  ],
+  "notes": "Proč: velmi jednoduché a hodí se i pro děti – kari omáčku máte rádi a tady se skoro nic nekrájí."
+ },
+ {
+  "title": "Korejské bulgogi s rýží",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 40,
+  "ingredients": [
+   "500 g hovězího (roštěnec nebo zadní) na tenké plátky",
+   "4 lžíce sójové omáčky",
+   "1 lžíce sezamového oleje",
+   "1 lžíce medu",
+   "1 hruška nebo jablko",
+   "3 stroužky česneku",
+   "kousek zázvoru",
+   "1 cibule",
+   "3 jarní cibulky",
+   "sezam",
+   "kimči nebo okurka k podávání",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Hrušku, česnek a zázvor nastrouhat a smíchat se sójovou omáčkou, sezamovým olejem a medem.",
+   "Maso naložit do marinády alespoň na 30 minut.",
+   "Na rozpálené pánvi zprudka opéct maso s cibulí po dávkách.",
+   "Posypat jarní cibulkou a sezamem, podávat s rýží a kimči."
+  ],
+  "notes": "Proč: korejské chutě vás lákají (bibimbap, Korejské recepty ve složce na vyzkoušení)."
+ },
+ {
+  "title": "Losos s miso glazurou a pak choi",
+  "category": "Hlavní jídla",
+  "portions": "2 porce",
+  "minutes": 25,
+  "ingredients": [
+   "2 filety lososa",
+   "1 lžíce miso pasty",
+   "1 lžíce sójové omáčky",
+   "1 lžíce medu",
+   "1 lžička sezamového oleje",
+   "2 pak choi (bok choy)",
+   "1 stroužek česneku",
+   "sezam",
+   "rýže k podávání"
+  ],
+  "steps": [
+   "Miso, sóju, med a sezamový olej smíchat a potřít lososa.",
+   "Péct 12–15 minut na 200 °C.",
+   "Pak choi rozpůlit a krátce orestovat s česnekem.",
+   "Podávat s rýží, posypat sezamem."
+  ],
+  "notes": "Proč: kombinuje vašeho pečeného lososa, soba nudle s miso a stir-fry bok choy."
+ },
+ {
+  "title": "Fajitas s kuřetem a paprikou",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "500 g kuřecích prsou",
+   "3 barevné papriky",
+   "1 červená cibule",
+   "1 limetka",
+   "1 lžička mletého kmínu",
+   "1 lžička uzené papriky",
+   "1 lžička česnekového prášku",
+   "8 tortill",
+   "zakysaná smetana",
+   "1 avokádo",
+   "2 lžíce oleje",
+   "sůl"
+  ],
+  "steps": [
+   "Maso, papriky a cibuli nakrájet na nudličky.",
+   "Maso promíchat s kořením, solí a limetkovou šťávou.",
+   "Na velmi rozpálené pánvi opéct maso, pak zeleninu, aby zůstala křupavá.",
+   "Podávat v teplých tortillách (třeba vašich domácích) se smetanou a avokádem."
+  ],
+  "notes": "Proč: plněné tortilly a domácí tortilly už děláte – tohle je rychlá teplá varianta."
+ },
+ {
+  "title": "Orzo rizoto s hráškem a citronem",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "300 g orza (těstovin ve tvaru rýže)",
+   "1 cibule",
+   "2 stroužky česneku",
+   "800 ml zeleninového vývaru",
+   "250 g mraženého hrášku",
+   "1 citron",
+   "50 g parmazánu",
+   "lžíce másla",
+   "čerstvá máta nebo bazalka",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na másle osmahnout cibuli a česnek, přidat orzo a krátce opéct.",
+   "Postupně přilévat horký vývar a za míchání vařit asi 10 minut.",
+   "Přidat hrášek a vařit další 3 minuty.",
+   "Vmíchat parmazán, citronovou kůru a šťávu a bylinky."
+  ],
+  "notes": "Proč: máte rádi rizota (cuketa s gorgonzolou, hlíva) – tohle je hotové za polovinu času."
+ },
+ {
+  "title": "Zapečené gnocchi s rajčaty a mozzarellou",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "800 g gnocchi",
+   "1 cibule",
+   "2 stroužky česneku",
+   "2 plechovky krájených rajčat",
+   "1 mozzarella",
+   "40 g parmazánu",
+   "čerstvá bazalka",
+   "lžíce olivového oleje",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na oleji osmahnout cibuli a česnek, přidat rajčata a 10 minut povařit, osolit.",
+   "Vmíchat syrové gnocchi a přelít vše do zapékací misky.",
+   "Posypat natrhanou mozzarellou a parmazánem.",
+   "Zapéct 15 minut na 220 °C, posypat bazalkou."
+  ],
+  "notes": "Proč: noky děláte rádi (s gorgonzolou, dýňové) – tohle je jednoduchá verze z hotových gnocchi."
+ },
+ {
+  "title": "Krupoto s houbami",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 50,
+  "ingredients": [
+   "250 g krup",
+   "300 g žampionů nebo hlívy",
+   "hrst sušených hub",
+   "1 cibule",
+   "2 stroužky česneku",
+   "1 l zeleninového vývaru",
+   "50 g másla",
+   "60 g parmazánu nebo eidamu",
+   "tymián",
+   "petržel",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Sušené houby namočit do horké vody, kroupy propláchnout.",
+   "Na másle osmahnout cibuli, česnek a nakrájené houby.",
+   "Přidat kroupy, postupně podlévat vývarem a vodou z hub a vařit 35–40 minut za občasného míchání.",
+   "Vmíchat sýr a zbytek másla, dochutit tymiánem a posypat petrželkou."
+  ],
+  "notes": "Proč: spojuje rizoto s hlívou a českou kuchyni (houby, kroupy) – sytý podzimní oběd."
+ },
+ {
+  "title": "Segedínský guláš",
+  "category": "Hlavní jídla",
+  "portions": "6 porcí",
+  "minutes": 90,
+  "ingredients": [
+   "800 g vepřové plece",
+   "500 g kysaného zelí",
+   "2 cibule",
+   "2 lžíce sádla",
+   "2 lžíce sladké mleté papriky",
+   "1 lžička kmínu",
+   "200 ml zakysané smetany",
+   "2 lžíce hladké mouky",
+   "knedlík k podávání",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na sádle osmahnout cibuli, přidat maso na kostky a opéct.",
+   "Přidat papriku a kmín, podlít vodou a dusit 45 minut.",
+   "Přidat propláchnuté zelí a dusit dalších 30 minut.",
+   "Smetanu rozmíchat s moukou, vmíchat, povařit a dochutit. Podávat s knedlíkem (třeba vaším hrnkovým)."
+  ],
+  "notes": "Proč: česká klasika do zimy, k zelňačce a kyselu; jde uvařit dopředu na dva dny."
+ },
+ {
+  "title": "Vietnamská nudlová miska s vepřovým (bún thịt nướng)",
+  "category": "Hlavní jídla",
+  "portions": "4 porce",
+  "minutes": 40,
+  "ingredients": [
+   "500 g vepřové krkovice na tenké plátky",
+   "3 lžíce rybí omáčky",
+   "2 lžíce cukru",
+   "3 stroužky česneku",
+   "1 citronová tráva",
+   "250 g rýžových nudlí",
+   "1 okurka",
+   "2 mrkve",
+   "ledový salát",
+   "máta a koriandr",
+   "pražené arašídy",
+   "1 limetka",
+   "1 chilli paprička"
+  ],
+  "steps": [
+   "Maso naložit do 2 lžic rybí omáčky, lžíce cukru, česneku a citronové trávy (aspoň 20 minut).",
+   "Nudle uvařit a propláchnout studenou vodou, zeleninu nakrájet na nudličky.",
+   "Maso zprudka opéct na pánvi nebo grilu.",
+   "Dresink: zbytek rybí omáčky a cukru, limetka, chilli a 4 lžíce vody. Složit misky a posypat bylinkami a arašídy."
+  ],
+  "notes": "Proč: svěží asijské jídlo se spoustou zeleniny – jako vaše smažené rýžové nudle, ale studené a lehčí."
+ },
+ {
+  "title": "Miso polévka s tofu a wakame",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 15,
+  "ingredients": [
+   "1 l vody nebo dashi vývaru",
+   "3 lžíce miso pasty",
+   "200 g tofu",
+   "1 lžíce sušené řasy wakame",
+   "3 jarní cibulky",
+   "hrst žampionů nebo shiitake"
+  ],
+  "steps": [
+   "Wakame namočit na 5 minut do vody.",
+   "Vodu nebo dashi přivést k varu, přidat nakrájené houby a 3 minuty povařit.",
+   "Stáhnout z plotny, miso rozmíchat v naběračce vývaru a vlít zpět (už nevařit).",
+   "Přidat tofu na kostičky, wakame a jarní cibulku."
+  ],
+  "notes": "Proč: rychlá japonská polévka – k soba nudlím s miso a vašemu tofu."
+ },
+ {
+  "title": "Kyselo-pálivá polévka (酸辣汤)",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 25,
+  "ingredients": [
+   "1 l kuřecího vývaru",
+   "150 g tofu",
+   "hrst hub shiitake nebo jidášova ucha",
+   "1 mrkev",
+   "2 vejce",
+   "3 lžíce rýžového octa",
+   "2 lžíce sójové omáčky",
+   "1 lžička mletého bílého pepře",
+   "chilli olej",
+   "2 lžíce kukuřičného škrobu",
+   "jarní cibulka"
+  ],
+  "steps": [
+   "Vývar přivést k varu, přidat nudličky hub, mrkve a tofu a 5 minut vařit.",
+   "Dochutit sójovou omáčkou, octem a bílým pepřem.",
+   "Zahustit škrobem rozmíchaným ve vodě.",
+   "Za míchání vlít tenkým pramínkem rozšlehaná vejce, podávat s chilli olejem a jarní cibulkou."
+  ],
+  "notes": "Proč: čínská klasika, sedí k vašim sečuánsko-hunanským jídlům a enoki/hlívě."
+ },
+ {
+  "title": "Rychlý ramen s vejcem a pak choi",
+  "category": "Polévky",
+  "portions": "2 porce",
+  "minutes": 30,
+  "ingredients": [
+   "800 ml kuřecího vývaru",
+   "2 porce ramen nudlí",
+   "2 vejce",
+   "2 pak choi",
+   "2 lžíce sójové omáčky",
+   "1 lžíce miso pasty",
+   "1 lžička sezamového oleje",
+   "2 stroužky česneku",
+   "kousek zázvoru",
+   "jarní cibulka",
+   "sezam"
+  ],
+  "steps": [
+   "Vejce vařit 6,5 minuty, zchladit a oloupat.",
+   "Vývar povařit s česnekem a zázvorem 10 minut, dochutit sójou, misem a sezamovým olejem.",
+   "Nudle uvařit podle návodu, pak choi krátce spařit ve vývaru.",
+   "Do misek dát nudle, zalít vývarem, přidat pak choi, půlky vajec, cibulku a sezam."
+  ],
+  "notes": "Proč: sytá asijská polévka jako celé jídlo – navazuje na thajskou kokosovou polévku a bok choy."
+ },
+ {
+  "title": "Pórková polévka s bramborem",
+  "category": "Polévky",
+  "portions": "4 porce",
+  "minutes": 30,
+  "ingredients": [
+   "2 pórky",
+   "3 brambory",
+   "1 l zeleninového vývaru",
+   "100 ml smetany",
+   "lžíce másla",
+   "muškátový oříšek",
+   "pažitka",
+   "sůl, pepř"
+  ],
+  "steps": [
+   "Na másle zvolna podusit nakrájený pórek, aby nezhnědl.",
+   "Přidat brambory na kostky, zalít vývarem a vařit 15 minut doměkka.",
+   "Rozmixovat, přilít smetanu, dochutit muškátovým oříškem, solí a pepřem.",
+   "Posypat pažitkou."
+  ],
+  "notes": "Proč: jednoduchý krém jako váš brokolicový nebo květákový, ze surovin dostupných celý rok."
+ }
+]

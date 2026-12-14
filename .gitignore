@@ -1,0 +1,26 @@
+# The GitHub repository is PUBLIC. Everything below stays on this PC only.
+
+# original family recipes (any spelling of the folder name)
+/[Rr][Ee][Cc][Ee][Pp][Tt][Yy]/
+
+# votes, history, sent plans, backups downloaded from the page
+/data/*.db
+/data/*.db-*
+/data/decisions.md
+/outbox/
+recepty-zaloha-*.json
+
+# private notes
+/plan.md
+
+# passwords / keys, in case there ever are any
+.env
+.env.*
+*.key
+*.pem
+
+# junk
+__pycache__/
+*.pyc
+.vscode/
+.claude/
