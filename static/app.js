@@ -116,7 +116,7 @@ function exploreHtml() {
       <div class="actions"><span class="spacer"></span>${votesHtml(r)} ${netHtml(r)}</div>
     </div>`).join('');
   return `<details class="slot explore" id="explore" ${S.exploreOpen ? 'open' : ''}>
-    <summary><b>✨ ${esc(S.state.explore)}</b> <span class="muted small">${rs.length} ${recipesWord(rs.length)}</span></summary>
+    <summary><b>${esc(S.state.explore)}</b> <span class="muted small">${rs.length} ${recipesWord(rs.length)}</span></summary>
     <p class="muted small">Tyhle recepty se samy nenabízejí. ${S.plan ? 'Klikni na některý a dej ho do plánu.' : 'Až vygeneruješ plán, můžeš z nich některý vybrat.'}</p>
     <div class="options">${cards}</div></details>`;
 }
