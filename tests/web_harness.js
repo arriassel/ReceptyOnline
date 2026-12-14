@@ -42,9 +42,11 @@ const rejects = (p, re) => assert.rejects(p, e => re.test(e.message));
 async function rules() {
   const store = {}, A = makeContext(store);
   const all = await A.call('/api/recipes'), by = new Map(all.map(r => [r.id, r]));
-  const st = (await A.call('/api/state')).settings;
+  const { settings: st, explore } = await A.call('/api/state');
+  const isNew = id => by.get(id).subcategory === explore;
+  assert(all.filter(r => isNew(r.id)).length > 10 && !all.some(r => isNew(r.id) && r.source === 'mine'));
   // votes: two dislikes ban a recipe; switching off bans it too
-  const mains = all.filter(r => r.category === 'Hlavní jídla' && r.source !== 'idea' && r.difficulty === 'easy');
+  const mains = all.filter(r => r.category === 'Hlavní jídla' && r.source !== 'idea' && r.difficulty === 'easy' && !isNew(r.id));
   const [banned, off] = mains;
   for (let i = 0; i < 2; i++) await A.call(`/api/recipes/${banned.id}/vote`, { value: -1 });
   await A.call(`/api/recipes/${off.id}`, { active: false });
@@ -52,6 +54,7 @@ async function rules() {
     const p = await A.call('/api/plan/generate', {}), ids = p.slots.flatMap(s => s.options);
     assert.strictEqual(new Set(ids).size, ids.length, 'no duplicates across meals');
     assert(!ids.includes(banned.id) && !ids.includes(off.id), 'banned / switched off never offered');
+    assert(!ids.some(isNew), explore + ' is never offered by itself');
     p.slots.forEach((s, j) => {
       assert.strictEqual(s.options.length, st.options_per_slot);
       assert.strictEqual(s.chosen, s.options[0]);
@@ -92,6 +95,11 @@ async function rules() {
     const q = await B.call('/api/plan/generate', {});
     assert(!q.slots.flatMap(s => s.options).some(id => chosen.includes(id)), 'already sent is not offered again');
   }
+  // the "something new" section is picked from only when a meal asks for it by name
+  const D = makeContext({}), cat = 'Hlavní jídla / ' + explore;
+  await D.call('/api/settings', { slots: [{ label: 'N', category: cat, difficulty: 'any', source: 'any' }] });
+  const only = (await D.call('/api/plan/generate', {})).slots[0].options;
+  assert(only.length === 3 && only.every(isNew));
   // nothing new left -> oldest sent first; liked ones return after N weeks
   const salads = all.filter(r => r.category === 'Saláty' && r.source !== 'idea'), db = JSON.parse(store.receptyapp);
   db.plans = salads.map((r, i) => ({ id: 1000 + i, status: 'sent', created: 'x', sent_at: `2020-01-${String(10 + i)}T10:00:00`, slots: [{ label: 'S', options: [r.id], seen: [r.id], chosen: r.id }] }));
@@ -123,6 +131,15 @@ async function ui() {
   assert.strictEqual((await U.call('/api/plan')).slots[slot].chosen, id);
   await U.click({ open: String(id) }); await settle();
   assert.match(U.els['#modal'].innerHTML, /Postup|Text/);
+  // open a soup from the "something new" section: its card is there and the soup meal is preselected
+  const soup = (await U.call('/api/recipes')).find(r => r.subcategory === 'Chci vařit něco nového!' && r.category === 'Polévky');
+  assert.match(html('plan'), /<details class="slot explore"[\s\S]*Chci vařit něco nového!/);
+  assert(html('plan').split('<details')[1].includes(`data-open="${soup.id}"`));
+  await U.click({ open: String(soup.id) }); await settle();
+  assert.match(U.els['#modal'].innerHTML, /<option value="2" selected>Polévka/);
+  U.ctx.document.querySelector('#m-slot').value = '2';
+  await U.els['#m-use'].onclick(); await settle();
+  assert.strictEqual((await U.call('/api/plan')).slots[2].chosen, soup.id);
   await U.click({ vote: '1', id: String(id) }); await settle();
   assert.strictEqual((await U.call(`/api/recipes/${id}`)).net, 1);
   await U.els['#send'].onclick(); await U.els['#send'].onclick(); await settle();

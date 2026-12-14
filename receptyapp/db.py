@@ -58,6 +58,10 @@ CREATE TABLE IF NOT EXISTS settings (
 );
 """
 
+# Subcategory of recipes the planner never offers by itself: they wait in their own section
+# of the Plán page (and are picked only for a meal set to exactly this category).
+EXPLORE = "Chci vařit něco nového!"
+
 DEFAULT_SETTINGS = {
     "slots": [
         {"label": "Hlavní jídlo 1", "category": "Hlavní jídla", "difficulty": "easy", "source": "any"},

@@ -2,6 +2,7 @@
  {
   "title": "Rajčata s vejci po čínsku (番茄炒蛋)",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "3 porce",
   "minutes": 15,
   "ingredients": [
@@ -25,6 +26,7 @@
  {
   "title": "Mapo tofu (麻婆豆腐)",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "3 porce",
   "minutes": 25,
   "ingredients": [
@@ -51,6 +53,7 @@
  {
   "title": "Kung pao kuře (宫保鸡丁)",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 30,
   "ingredients": [
@@ -79,6 +82,7 @@
  {
   "title": "Sečuánský lilek (鱼香茄子)",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "3 porce",
   "minutes": 30,
   "ingredients": [
@@ -106,6 +110,7 @@
  {
   "title": "Pad kra pao – thajské kuře s bazalkou",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "3 porce",
   "minutes": 20,
   "ingredients": [
@@ -132,6 +137,7 @@
  {
   "title": "Massaman curry s kuřetem a bramborami",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "5 porcí",
   "minutes": 50,
   "ingredients": [
@@ -158,6 +164,7 @@
  {
   "title": "Palak paneer",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 35,
   "ingredients": [
@@ -186,6 +193,7 @@
  {
   "title": "Japonské kari s kuřetem a zeleninou",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "5 porcí",
   "minutes": 40,
   "ingredients": [
@@ -208,6 +216,7 @@
  {
   "title": "Korejské bulgogi s rýží",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 40,
   "ingredients": [
@@ -235,6 +244,7 @@
  {
   "title": "Losos s miso glazurou a pak choi",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "2 porce",
   "minutes": 25,
   "ingredients": [
@@ -386,6 +396,7 @@
  {
   "title": "Vietnamská nudlová miska s vepřovým (bún thịt nướng)",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 40,
   "ingredients": [
@@ -414,6 +425,7 @@
  {
   "title": "Miso polévka s tofu a wakame",
   "category": "Polévky",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 15,
   "ingredients": [
@@ -435,6 +447,7 @@
  {
   "title": "Kyselo-pálivá polévka (酸辣汤)",
   "category": "Polévky",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 25,
   "ingredients": [
@@ -461,6 +474,7 @@
  {
   "title": "Rychlý ramen s vejcem a pak choi",
   "category": "Polévky",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "2 porce",
   "minutes": 30,
   "ingredients": [

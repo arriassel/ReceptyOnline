@@ -56,6 +56,7 @@
     if (slot.category && path !== slot.category && !path.startsWith(slot.category + ' / ')) return false;
     if (!(DIFFS[slot.difficulty] || DIFFS.any).includes(r.difficulty_effective)) return false;
     const src = slot.source || 'any';
+    if (r.subcategory === RULES.explore) return slot.category === path && (src === 'any' || src === r.source);
     return src === 'any' ? r.source !== 'idea' : r.source === src;
   }
   function weight(r) {
@@ -299,7 +300,7 @@
     const all = allRecipes(), cats = {};
     for (const r of all) for (const p of new Set([r.category, catPath(r)])) cats[p] = (cats[p] || 0) + 1;
     const n = src => all.filter(r => r.source === src).length;
-    return { settings: settings(), next_send: null,
+    return { settings: settings(), next_send: null, explore: RULES.explore,
              categories: Object.keys(cats).sort().map(path => ({ path, count: cats[path] })),
              counts: { total: all.length, mine: n('mine'), added: n('added'), idea: n('idea'), never_sent: all.filter(r => !r.last_sent).length } };
   }

@@ -10,7 +10,7 @@ import json
 import sys
 
 from receptyapp import importer, shopping
-from receptyapp.db import DEFAULT_SETTINGS, ROOT
+from receptyapp.db import DEFAULT_SETTINGS, EXPLORE, ROOT
 
 OUT = ROOT / "index.html"  # repository root: that is where GitHub Pages looks
 FIELDS = ["title", "source", "category", "subcategory", "status", "portions", "minutes",
@@ -50,6 +50,7 @@ def rules():
         "sections": [[name, js_regex(rx)] for name, rx in shopping.SECTIONS],
         "section_order": shopping.SECTION_ORDER,
         "other": shopping.OTHER,
+        "explore": EXPLORE,
     }
 
 

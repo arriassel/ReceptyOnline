@@ -38,6 +38,8 @@ select, input[type=text], input[type=number], input[type=time], input[type=email
 @media (max-width: 1000px) { .plan-grid { grid-template-columns: 1fr; } }
 
 .slot { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px 14px; margin-bottom: 14px; }
+.explore { border-color: #d9cdee; }
+.explore summary { cursor: pointer; font-size: 16px; padding: 4px 0; }
 .slot-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
 .slot-head b { font-size: 16px; }
 .slot-head .spacer { flex: 1; }

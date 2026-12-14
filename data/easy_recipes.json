@@ -104,6 +104,7 @@
  {
   "title": "Smažená rýže s vejcem a zeleninou",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "3 porce",
   "minutes": 20,
   "ingredients": [
@@ -190,6 +191,7 @@
  {
   "title": "Kuřecí nudličky s paprikou po čínsku",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 25,
   "ingredients": [
@@ -749,6 +751,7 @@
  {
   "title": "Rychlé krůtí kari",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 30,
   "ingredients": [
@@ -768,7 +771,6 @@
    "Přidat maso na nudličky a zakryté pomalu vařit 6–8 minut.",
    "Maso vyndat, omáčku svařit na polovinu, dosolit, vrátit maso a podávat s rýží."
   ],
-  "subcategory": "Kuchařka pro dceru",
   "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
  },
  {
@@ -851,6 +853,7 @@
  {
   "title": "Kuřecí paličky tandoori",
   "category": "Hlavní jídla",
+  "subcategory": "Chci vařit něco nového!",
   "portions": "4 porce",
   "minutes": 60,
   "ingredients": [
@@ -870,7 +873,6 @@
    "Péct 15 minut, otočit, stáhnout na 160 °C a péct dalších asi 30 minut doměkka.",
    "Podávat s rýží nebo s chlebem a zeleninou."
   ],
-  "subcategory": "Kuchařka pro dceru",
   "notes": "Zdroj: Kuchařka pro dceru (recepty dne z FB) – převedeno do přehledné podoby."
  }
 ]

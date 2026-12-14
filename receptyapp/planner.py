@@ -42,6 +42,8 @@ def matches(r, slot, settings):
     if r["difficulty_effective"] not in DIFFICULTY_SETS.get(slot.get("difficulty", "any"), DIFFICULTY_SETS["any"]):
         return False
     src = slot.get("source", "any")
+    if r["subcategory"] == db.EXPLORE:  # only when the meal asks for this section by name
+        return cat == path and src in ("any", r["source"])
     if src == "any":  # new ideas only come in through their own option (see pick_options)
         return r["source"] != "idea"
     return r["source"] == src

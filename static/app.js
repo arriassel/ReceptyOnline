@@ -32,7 +32,7 @@ const SLOT_SRC = { any: 'Naše + běžné (+1 nový nápad)', mine: 'Jen naše',
 const WEEKDAYS = ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'];
 
 const S = {
-  tab: 'plan', state: null, plan: null, recipes: null, lastSent: null,
+  tab: 'plan', state: null, plan: null, recipes: null, lastSent: null, exploreOpen: false,
   filters: { q: '', cat: 'Hlavní jídla', diff: '', src: '', never: false, off: false },
 };
 
@@ -103,6 +103,28 @@ async function loadState() {
 }
 async function refreshRecipes() { S.recipes = await api('/api/recipes'); }
 
+// ---------- sekce „Chci vařit něco nového!“ ----------
+// Recepty, které plánovač sám nenabízí – do plánu se dostanou jen odtud.
+function exploreHtml() {
+  const rs = S.recipes.filter(r => r.subcategory === S.state.explore && r.active && !r.missing);
+  if (!rs.length) return '';
+  const cards = rs.map(r => `
+    <div class="card idea" data-open="${r.id}">
+      <div class="title">${esc(r.title)}</div>
+      <div class="row small muted">${esc(r.category)}${r.minutes ? ' · ' + r.minutes + ' min' : ''}${r.portions ? ' · ' + esc(r.portions) : ''}</div>
+      <div class="row"><span class="badge ${r.difficulty_effective}">${DIFF[r.difficulty_effective]}</span>${r.last_sent ? `<span class="badge">vařeno ${daysAgo(r.last_sent)}</span>` : ''}</div>
+      <div class="actions"><span class="spacer"></span>${votesHtml(r)} ${netHtml(r)}</div>
+    </div>`).join('');
+  return `<details class="slot explore" id="explore" ${S.exploreOpen ? 'open' : ''}>
+    <summary><b>✨ ${esc(S.state.explore)}</b> <span class="muted small">${rs.length} ${recipesWord(rs.length)}</span></summary>
+    <p class="muted small">Tyhle recepty se samy nenabízejí. ${S.plan ? 'Klikni na některý a dej ho do plánu.' : 'Až vygeneruješ plán, můžeš z nich některý vybrat.'}</p>
+    <div class="options">${cards}</div></details>`;
+}
+function bindExplore() {
+  const d = $('#explore');
+  if (d) d.ontoggle = () => { S.exploreOpen = d.open; };
+}
+
 // ---------- PLÁN ----------
 async function renderPlan() {
   S.plan = await api('/api/plan');
@@ -117,8 +139,9 @@ async function renderPlan() {
   if (!S.plan) {
     el.innerHTML = `${sent}<div class="empty"><h2>Žádný rozpracovaný plán</h2>
       <p class="muted">Vygeneruj možnosti pro ${S.state.settings.slots.length} jídla, u každého jednu vyber a odešli.</p>
-      <button class="btn primary" id="gen">Vygenerovat možnosti</button></div>`;
+      <button class="btn primary" id="gen">Vygenerovat možnosti</button></div><br>${exploreHtml()}`;
     $('#gen').onclick = generate;
+    bindExplore();
     return;
   }
   const p = S.plan;
@@ -146,11 +169,12 @@ async function renderPlan() {
       <button class="btn" id="gen">↻ Začít znovu</button>
       <button class="btn primary" id="send">${SEND}</button></div>
     <div class="plan-grid">
-      <div>${slots}<button class="btn" id="add-slot">+ Přidat jídlo</button></div>
+      <div>${slots}<button class="btn" id="add-slot">+ Přidat jídlo</button><br><br>${exploreHtml()}</div>
       <aside class="shop">${shoppingHtml(p.shopping)}</aside>
     </div>`;
   $('#gen').onclick = generate;
   $('#send').onclick = sendPlan;
+  bindExplore();
   $('#add-slot').onclick = async () => {
     const slot = { label: `Hlavní jídlo ${p.slots.filter(s => s.category === 'Hlavní jídla').length + 1}`, category: 'Hlavní jídla', difficulty: 'any', source: 'any' };
     await api(`/api/plan/${p.id}/add_slot`, { slot }); renderPlan();
@@ -241,8 +265,10 @@ function drawTable() {
 async function openRecipe(id) {
   const r = await api(`/api/recipes/${id}`);
   const m = $('#modal');
+  // předvyber jídlo stejné kategorie (polévku k polévce)
+  const fits = S.plan ? S.plan.slots.findIndex(s => (s.category || '').split(' / ')[0] === r.category) : -1;
   const slotPicker = S.plan && S.plan.status === 'draft'
-    ? `<select id="m-slot">${S.plan.slots.map((s, i) => `<option value="${i}">${esc(s.label)}</option>`).join('')}</select><button class="btn" id="m-use">Dát do plánu</button>` : '';
+    ? `<select id="m-slot">${S.plan.slots.map((s, i) => `<option value="${i}" ${i === fits ? 'selected' : ''}>${esc(s.label)}</option>`).join('')}</select><button class="btn" id="m-use">Dát do plánu</button>` : '';
   const ings = r.ingredients.map(i => i.endsWith(':') ? `<li style="list-style:none;margin-left:-18px;font-weight:600">${esc(i)}</li>` : `<li>${esc(i)}</li>`).join('');
   m.innerHTML = `<div class="modal-body">
     <button class="btn ghost modal-close" id="m-close">✕</button>

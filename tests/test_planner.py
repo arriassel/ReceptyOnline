@@ -95,6 +95,17 @@ class Generate(PlannerTest):
         self.settings(idea_option=False)
         self.assertNotIn(idea, planner.generate(self.conn)["slots"][0]["options"])
 
+    def test_something_new_section_is_never_offered_by_itself(self):
+        own = self.mains(3)
+        new = [add_recipe(self.conn, f"Nové {s}", source=s, subcategory=db.EXPLORE) for s in ("added", "idea")]
+        self.settings(options_per_slot=5, idea_option=True)
+        p = planner.generate(self.conn)
+        self.assertEqual(set(self.offered(p)), set(own))
+        p = planner.choose(self.conn, p["id"], 0, new[0])  # … but can be put into the plan
+        self.assertEqual(p["slots"][0]["chosen"], new[0])
+        self.settings(slots=[{**MAIN, "category": "Hlavní jídla / " + db.EXPLORE}], options_per_slot=5)
+        self.assertEqual(set(self.offered(planner.generate(self.conn))), set(new))
+
     def test_generate_replaces_old_draft(self):
         self.mains(3)
         self.settings()

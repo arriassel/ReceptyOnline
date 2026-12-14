@@ -54,6 +54,7 @@ def state(conn):
             "never_sent": sum(1 for r in recipes if not r["last_sent"] and not r["missing"]),
         },
         "next_send": next_send(settings["schedule"]),
+        "explore": db.EXPLORE,
     }
 
 
@@ -170,9 +171,8 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     conn = db.connect()
-    if conn.execute("SELECT COUNT(*) FROM recipes").fetchone()[0] == 0:
-        print("First run – importing recipes …")
-        print(importer.rescan(conn))
+    print("Loading recipes …")  # every start, so edited files show up; votes and history are kept
+    importer.rescan(conn)
     decisions.write(conn)
     conn.close()
     url = f"http://localhost:{PORT}"
